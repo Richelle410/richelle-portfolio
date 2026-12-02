@@ -1,0 +1,1 @@
+Vercel-ready static portfolio. The homepage is index.html. Upload this folder/repository to Vercel as a static site. The Edit Website button is included; use Save & Download Updated Website after edits.
